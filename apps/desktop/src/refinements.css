@@ -1,0 +1,72 @@
+/* Selected navigation keeps an explicit foreground/background pair on hover. */
+button.primary:hover:not(:disabled), button.primary:focus-visible { background: var(--ink); color: var(--bg); border-color: var(--ink); opacity: 1; }
+.conversation-card { display: flex; align-items: center; gap: 12px; padding: 12px; }
+.conversation-card .conversation-link { border: 0; flex: 1; min-width: 0; }
+.confirmation { border: 2px solid var(--ink); }
+.message-actions { gap: 7px; margin: 12px 0; }
+.message-actions button { font-size: 11px; padding: 6px 9px; }
+.session-button { font-size: 11px; min-height: 30px; padding: 5px 9px; }
+.draft-attachments { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 12px; }
+.draft-file { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.transfer-files { list-style: none; margin: 16px 0; padding: 0; }
+.transfer-files li { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.transfer-files li > div { min-width: 0; overflow-wrap: anywhere; }
+.transfer-files button { flex-shrink: 0; }
+.transfer-card progress { width: 100%; height: 9px; accent-color: var(--ink); }
+.transfer-error { border-left: 2px solid var(--ink); padding-left: 12px; overflow-wrap: anywhere; }
+@media (max-width:680px) { .transfer-files li { flex-wrap: wrap; } .transfer-card .actions button { flex-basis: auto; } }
+@media (max-width: 680px) { .runtime-state > span { display: none; } .conversation-card { gap: 6px; } }
+.rail > button[aria-current="page"]:hover:not(:disabled),
+.rail > button[aria-current="page"]:focus-visible {
+  background: #e7e7e7;
+  color: #161616;
+  opacity: 1;
+}
+.rail > button:focus-visible { outline-color: #eee; }
+.sidebar nav button:hover:not(:disabled) { color: var(--ink); background: var(--hover); }
+.sidebar nav button.current { font-weight: 600; }
+.sidebar > h2 { font-weight: 650; padding-bottom: 16px; margin-bottom: 12px; border-bottom: 1px solid var(--line); }
+.page-heading h1 { font-weight: 600; }
+.page-heading { gap: 24px; padding-right: 76px; }
+.heading-actions { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 12px; flex-shrink: 0; }
+.heading-actions button { min-height: 38px; }
+
+/* A single notification area outside the content grid, in both themes. */
+.toast-region { position: fixed; z-index: 100; top: 16px; left: 50%; transform: translateX(-50%); width: min(540px, calc(100vw - 32px)); pointer-events: none; }
+.toast { display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 16px; background: var(--bg); color: var(--ink); border: 1px solid var(--ink); border-radius: 10px; box-shadow: 0 8px 32px #0003; pointer-events: auto; }
+.toast > svg { flex-shrink: 0; margin-top: 2px; }
+.toast-message { flex: 1; min-width: 0; overflow-wrap: anywhere; line-height: 1.65; font-size: 13px; }
+.toast .icon-button { flex-shrink: 0; margin-top: -4px; margin-right: -5px; }
+
+/* The right-edge arrow remains reachable while the guide scrolls separately. */
+.guide-toggle { position: fixed; z-index: 51; top: 94px; right: 0; display: flex; flex-direction: column; gap: 1px; min-width: 42px; padding: 10px 6px; border-right: 0; border-radius: 8px 0 0 8px; background: var(--bg); box-shadow: -2px 2px 8px #0001; }
+.guide-toggle span { font-size: 10px; }
+.guide-open .guide-toggle { right: min(360px, calc(100vw - 56px)); }
+.help-guide { position: fixed; z-index: 50; right: 0; top: 60px; bottom: 0; width: min(360px, calc(100vw - 56px)); background: var(--bg); color: var(--ink); border-left: 1px solid var(--line); box-shadow: -12px 0 32px #0002; display: flex; flex-direction: column; }
+.help-guide > header { padding: 22px 22px 16px; border-bottom: 1px solid var(--line); }
+.help-guide h2 { font-size: 20px; font-weight: 650; margin-top: 6px; }
+.help-guide header p { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
+.guide-body { overflow-y: auto; overscroll-behavior: contain; padding: 0 22px 28px; }
+.guide-body section { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.guide-body h3 { font-size: 14px; font-weight: 650; margin: 0 0 10px; }
+.guide-body p, .guide-body li { font-size: 12px; line-height: 1.85; }
+.guide-body p:last-child { margin-bottom: 0; }
+.guide-body ol, .guide-body ul { padding-left: 19px; margin: 8px 0; }
+.guide-body li + li { margin-top: 10px; }
+.guide-body summary { font-size: 12px; font-weight: 600; padding: 8px 0; }
+.guide-body pre { font-size: 11px; padding: 12px; }
+.guide-note { color: var(--muted); padding-top: 14px; }
+@media (max-width: 950px) {
+  .heading-actions { justify-content: flex-start; }
+  .page-heading { padding-right: 70px; }
+}
+@media (max-width: 680px) {
+  .sidebar > h2 { display: block; font-size: 11px; padding: 4px 8px 8px; margin-bottom: 6px; }
+  .page-heading { padding-right: 64px; }
+  .heading-actions { gap: 10px; }
+  .guide-toggle { top: 186px; }
+  .help-guide { top: 56px; }
+  .toast-region { top: 10px; }
+  .help-guide > header { padding: 18px; }
+  .guide-body { padding-left: 18px; padding-right: 18px; }
+}

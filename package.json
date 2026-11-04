@@ -1,0 +1,16 @@
+{
+  "name": "secure-tunnel",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "setup": "npm --prefix apps/desktop ci",
+    "dev": "node tools/desktop.cjs dev",
+    "dev:web": "npm --prefix apps/desktop run dev",
+    "test:go": "node tools/go.cjs test ./...",
+    "test:ui": "npm --prefix apps/desktop test",
+    "test": "node tools/check.cjs",
+    "build:bridge": "node tools/build-bridge.cjs",
+    "build:web": "npm --prefix apps/desktop run build",
+    "build:desktop": "node tools/desktop.cjs build --no-bundle"
+  }
+}

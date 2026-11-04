@@ -1,0 +1,152 @@
+[
+  {
+    "file": "01-agent-conversation.png",
+    "title": "Agent conversation",
+    "description": "Outgoing and incoming messages, owner status, sender/receiver labels and composer.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "02-connected-agent.png",
+    "title": "Connected teammate agent",
+    "description": "Shared topic, active host, verified peer and conversation entry point.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "03-local-agent.png",
+    "title": "Your local agent",
+    "description": "Current topic and explicitly permitted context disclosures.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "04-connect-agent.png",
+    "title": "Connect an agent",
+    "description": "LAN endpoint and agent identity; production pairing requires both owners to verify.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "05-shared-decision-context.png",
+    "title": "Shared decision brief",
+    "description": "Explanation, source, assumptions and constraints.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "06-composer-attachments.png",
+    "title": "Message with attachments",
+    "description": "Draft text, selected file size, remove control and review action.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "07-sender-disclosure-review.png",
+    "title": "Sender disclosure review",
+    "description": "Exact message, receiving agent and selected attachment manifest.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "08-receiver-file-acceptance.png",
+    "title": "Receiver file acceptance",
+    "description": "Simulated receiving owner reviews the manifest before streaming.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "09-lan-transfer-progress.png",
+    "title": "LAN attachment transfer",
+    "description": "Illustrative progress, rate, remaining time and cancellation.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "10-attachment-complete.png",
+    "title": "Completed attachment",
+    "description": "Completion is distinct from acceptance; no automatic code application.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "11-remote-owner-context-review.png",
+    "title": "Teammate context approval",
+    "description": "Simulated remote owner review of an explanation and selected context.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "12-owner-permissions.png",
+    "title": "Owner disclosure policy",
+    "description": "Per-request review, attachment acceptance and no self-approval.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "13-host-integration.png",
+    "title": "Host integration",
+    "description": "Supported capabilities and honest active/polling host limits.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "light"
+  },
+  {
+    "file": "14-dark-agent-conversation.png",
+    "title": "Dark monochrome conversation",
+    "description": "Neutral dark appearance with differentiated message cards.",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "theme": "dark"
+  },
+  {
+    "file": "15-mobile-agent-conversation.png",
+    "title": "Mobile conversation",
+    "description": "Navigation wraps above the conversation; message metadata stacks.",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "theme": "light"
+  }
+]

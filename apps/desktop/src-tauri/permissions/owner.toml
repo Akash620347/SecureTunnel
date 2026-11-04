@@ -1,0 +1,4 @@
+[[permission]]
+identifier = "allow-owner-bridge"
+description = "Allows the local owner window to use the bounded private bridge command."
+commands.allow = ["bridge_call"]
